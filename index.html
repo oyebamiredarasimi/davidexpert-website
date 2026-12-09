@@ -79,7 +79,23 @@
     .card li{margin:8px 0}
     .card-link{display:inline-flex;margin-top:22px;color:#315fd5;font-weight:850;font-size:.9rem}
     .about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:70px;align-items:center}
-    .about-visual{position:relative;min-height:340px;border-radius:30px;padding:34px;background:linear-gradient(145deg,#eaf0ff,#e3fbf7);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+    .about-visual{
+  position:relative;
+  min-height:340px;
+  border-radius:30px;
+  overflow:hidden;
+  padding:0;
+  background:#eaf0ff;
+  display:block;
+}
+
+.profile-photo{
+  width:100%;
+  height:340px;
+  object-fit:cover;
+  display:block;
+  border-radius:30px;
+}
     .about-visual:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;border:1px solid rgba(49,95,213,.15);right:-65px;top:-75px;box-shadow:0 0 0 30px rgba(49,95,213,.04),0 0 0 60px rgba(49,95,213,.035)}
     .about-monogram{position:relative;z-index:1;font-size:5rem;line-height:1;font-weight:950;letter-spacing:-.09em;color:#315fd5}
     .about-visual p{position:relative;z-index:1;max-width:260px;color:#52627a;font-weight:650}
@@ -306,7 +322,13 @@
 
     <section id="about">
       <div class="wrap about-grid">
-        <div class="about-visual"><div class="about-monogram">D.</div><p>Professional digital-business support built around clarity, quality and a better client experience.</p></div>
+        <div class="about-visual">
+  <img
+    src="davidexpert-profile.png"
+    alt="DavidExpert professional profile portrait"
+    class="profile-photo"
+  >
+</div><div class="about-monogram">D.</div><p>Professional digital-business support built around clarity, quality and a better client experience.</p></div>
         <div class="about-copy">
           <div class="kicker">About David</div>
           <h2>Your project deserves a clear plan—not guesswork.</h2>
