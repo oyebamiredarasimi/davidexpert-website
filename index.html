@@ -152,7 +152,91 @@
       .hero-actions .btn{width:100%}.whatsapp-float{right:14px;bottom:14px}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+ 
+.de-portfolio {
+  padding: 90px 7%;
+  background: #f5f8ff;
+  color: #14213d;
+}
+
+.de-portfolio .section-heading {
+  max-width: 680px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.de-portfolio .eyebrow {
+  color: #315fd5;
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.de-portfolio h2 {
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 12px 0;
+}
+
+.de-portfolio .section-heading p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.portfolio-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 35px rgba(20, 33, 61, .06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(20, 33, 61, .12);
+}
+
+.portfolio-icon {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.portfolio-category {
+  color: #315fd5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.portfolio-card h3 {
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.portfolio-card p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .de-portfolio {
+    padding: 65px 6%;
+  }
+}
+ </style>
 </head>
 <body>
 <!-- DAVIDEXPERT CONTACT IMPROVEMENTS -->
@@ -208,6 +292,37 @@
     box-shadow: 0 5px 20px #0005;
   }
 </style>
+
+<section class="de-portfolio" id="portfolio">
+  <div class="section-heading">
+    <span class="eyebrow">MY WORK</span>
+    <h2>Portfolio & Experience</h2>
+    <p>Explore the services and solutions I provide to help businesses grow online.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <article class="portfolio-card">
+      <div class="portfolio-icon">🛒</div>
+      <span class="portfolio-category">E-COMMERCE</span>
+      <h3>Walmart Marketplace Support</h3>
+      <p>Account setup guidance, store optimization, product listing support and marketplace management.</p>
+    </article>
+
+    <article class="portfolio-card">
+      <div class="portfolio-icon">📈</div>
+      <span class="portfolio-category">DIGITAL PUBLISHING</span>
+      <h3>Google AdSense Support</h3>
+      <p>Website preparation, monetization guidance, policy compliance and AdSense troubleshooting.</p>
+    </article>
+
+    <article class="portfolio-card">
+      <div class="portfolio-icon">💻</div>
+      <span class="portfolio-category">WEBSITE SUPPORT</span>
+      <h3>Website Optimization</h3>
+      <p>Professional website improvements focused on user experience, presentation and performance.</p>
+    </article>
+  </div>
+</section>
 
 <section class="de-contact" id="contact">
   <h2>Let's Work Together</h2>
